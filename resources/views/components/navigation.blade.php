@@ -14,7 +14,7 @@
             Create Task
         </a>
 
-        <div class="nav-link">{{ auth()->user()->name }}</div>
+        <div class="nav-link">Logged In As: {{ auth()->user()->name }}</div>
 
         <form action="{{ route('logout') }}" method="POST">
             @csrf
