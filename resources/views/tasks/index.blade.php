@@ -99,5 +99,7 @@
         </div>
 
     </div>
-
+    @push("scripts")
+    <script src="/js/fetch-demo.js"></script>
+    @endpush
 </x-layouts.app>
